@@ -23,7 +23,7 @@ document.addEventListener("classSubjectsReady", () =>{
             
             // fetch(logo_path).then(resp => {
             //     if (!resp.ok) {
-            //         logo_path = "/RecursoLik/Assets/RecursoLik Symbol.png"
+            //         logo_path = "/Recurso2Lik/Assets/Recurso2Lik Symbol.png"
             //     }
                 
                 subject = 
