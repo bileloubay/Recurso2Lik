@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecursoLik</title>
+    <link rel="stylesheet" href="/RecursoLik/CSS/root.css">
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            background-color: var(--header-bg-color);
+            /* background-color: #fff; */
+        }
+        main{
+            width: 400px;
+            max-width: 90%;
+            /* height: 100dvh; */
+            margin-inline: auto;
+            /* background-color: rgb(0, 67, 67); */
+        }
+        header{
+            width: 100%;
+            height: 50%;
+            text-align: center;
+        }
+
+        header img{
+            max-width: 100%;
+            max-height: 100%;
+        }
+
+        main-content{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 25%;
+            background-color: var(--logo-color);
+            border-radius: 25px;
+            padding-block: 10px;
+        }
+
+        main-content>div div{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        main-content select{
+            display: block;
+            padding: 5px 20px;
+            border-radius: 11px;
+            /* background-color: rgba(0, 255, 255, 0.436) */
+        }
+
+        main-content p{
+            color: var(--header-bg-color);
+            padding: 0 5px;
+            text-align: center;
+            font-size: 16px;
+            margin-top: 0;
+        }
+
+        #sep{
+            display: block;
+            width: 100%;
+            height: 2px;
+            border-bottom: 1px solid black;
+            color: var(--logo-color);
+            background-color: rgba(0, 128, 128, 0.206);
+        }
+        
+        main-content button{
+            color: var(--logo-color);
+            background-color: var(--header-bg-color);
+            padding: 2px 10px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+<body>
+    <main>
+        <header>
+            <img src="/RecursoLik/Assets/RecursoLik.png" alt="RecursoLik">
+        </header>
+        <main-content>
+            <div>
+                <p>
+                    A platform that gathers all your class information in one trusted place
+                </p>
+                <div>
+                    <select></select>
+                    <button onclick="gotoClass()">View Class</button>
+                </div>
+            </div>
+        </main-content>
+    </main>
+    <script src="main_script.js"></script>
+</body>
+</html>

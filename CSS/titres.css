@@ -1,0 +1,99 @@
+titre{
+    display: block;
+    font-weight: bold;
+    margin-top: 0;
+    padding-block: 5px;
+    color: var(--titre);
+    text-align: center;
+    font-size: 24px;
+    font-family: serif;
+
+}
+
+st1, st2, st3, st-or, st-rs{
+    display: inline-block;
+    font-weight: bold;
+    width: fit-content;
+    font-family: 'Courier New', Courier, monospace;
+    border-bottom: 3px double;
+    padding-right: 10px;
+    margin-top: 10px;
+    padding-bottom: 3px;
+    &:not([no-brd]){
+        &~pad:not(.unset){
+            border-left: 3px double;
+            border-bottom: 3px double;
+            /* padding-bottom: 15px; */
+            margin-bottom: 0px;
+            --border-opacity: 100%;
+        }
+    }
+    
+}
+
+
+st1{
+    color: var(--stitre1);
+    font-size: 20px;
+    border-color: rgb(from var(--stitre1) r g b / var(--border-opacity));
+    &:not([no-brd]){
+        &~pad:not(.unset){
+            margin-bottom: 20px;
+            border-color: rgb(from var(--stitre1) r g b / var(--border-opacity));
+        }
+    }
+}
+
+
+
+st2{
+    color: var(--stitre2);
+    font-size: 19px;
+    border-color: rgb(from var(--stitre2) r g b / var(--border-opacity));
+    &:not([no-brd]){
+        &~pad:not(.unset){
+            margin-bottom: 10px;
+            border-color: rgb(from var(--stitre2) r g b / var(--border-opacity));
+        }
+    }
+}
+
+
+
+st3{
+    color: var(--stitre3);
+    font-size: 18px;
+    /* margin-inline: auto; */
+    border-color: rgb(from var(--stitre3) r g b / var(--border-opacity));
+    &:not([no-brd]){
+        &~pad:not(.unset){
+            margin-bottom: 7px;
+            border-color: rgb(from var(--stitre3) r g b / var(--border-opacity));
+        }
+    }
+}
+
+st-rs{
+    color: var(--rose);
+    font-size: 17px;
+    border-color: rgb(from var(--rose) r g b / var(--border-opacity));
+    /* margin-inline: auto; */
+    &:not([no-brd]){
+        &~pad:not(.unset){
+            border-color: rgb(from var(--rose) r g b / var(--border-opacity));
+        }
+    }
+}
+
+st-or{
+    color: var(--orange);
+    font-size: 16px;
+    border-color: rgb(from var(--orange) r g b / var(--border-opacity));
+    /* margin-inline: auto; */
+    &:not([no-brd]){
+        &~pad:not(.unset){
+        border-color: rgb(from var(--orange) r g b / var(--border-opacity));
+        }
+    }
+}
+
